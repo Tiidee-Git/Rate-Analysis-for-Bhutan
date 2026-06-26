@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-powered tender rate analysis system for Bhutan construction industry. Automated BSR 2026 rate calculation with market intelligence.">
+    <meta name="keywords" content="Bhutan, construction, rate analysis, tender, BSR 2026, LMC, AI">
+    <meta name="author" content="Tiidee-Git">
+    <meta name="og:title" content="Bhutan Rate Analysis System">
+    <meta name="og:description" content="AI-powered tender rate analysis for Bhutan construction tenders">
+    <meta name="og:image" content="https://opengraph.b-cdn.net/production/images/3bb6c9e3-91b7-4faa-ad7e-8923e5a85dda.png">
+    
+    <title>Bhutan Rate Analysis System | AI-Powered Tender Rate Calculation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='80'>🏔️</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo">🏔️</span>
+                <span class="brand-name">Rate Analysis</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#tech">Technology</a></li>
+                <li><a href="#quickstart">Quick Start</a></li>
+                <li><a href="#demo">Demo</a></li>
+                <li><a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan" target="_blank" class="btn-github">GitHub</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Bhutan Rate Analysis System</h1>
+                <p class="subtitle">AI-Powered Tender Rate Analysis for Construction Industry</p>
+                <p class="description">
+                    Automate construction tender rate analysis by combining regulatory BSR 2026 documents 
+                    with real-time market intelligence and AI-driven pricing.
+                </p>
+                <div class="hero-buttons">
+                    <a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan" class="btn btn-primary">View on GitHub</a>
+                    <a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan#quick-start" class="btn btn-secondary">Get Started</a>
+                </div>
+                <div class="badges">
+                    <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License">
+                    <img src="https://img.shields.io/badge/python-3.9+-blue.svg" alt="Python 3.9+">
+                    <img src="https://img.shields.io/badge/React-18.2+-61dafb.svg" alt="React 18.2+">
+                    <img src="https://img.shields.io/badge/PostgreSQL-12+-336791.svg" alt="PostgreSQL 12+">
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-graphic">
+                    📊 Rate Analysis 💰
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Item Lookup</h3>
+                    <p>Search and retrieve official BSR 2026 item codes with automatic LMC coefficient mapping</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI Market Rates</h3>
+                    <p>AI-driven market rate generation using OpenAI GPT-4o or Anthropic Claude with web search</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Rate Calculation</h3>
+                    <p>Automated BSR 2026 rate calculation with statutory charges (tools, lubrication, wastage)</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📍</div>
+                    <h3>Multi-Location</h3>
+                    <p>Support for all Bhutan locations: Thimphu, Phuentsholing, Gelephu, Samdrup Jongkhar</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Detailed Reports</h3>
+                    <p>Component-wise cost breakdown with labour, material, and machinery cost analysis</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Batch Analysis</h3>
+                    <p>Analyze multiple items simultaneously for comprehensive tender rate estimation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="workflow">
+                <div class="workflow-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Select Location</h3>
+                        <p>Choose your construction project location</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Search Item</h3>
+                        <p>Find BSR 2026 item code</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Generate Rates</h3>
+                        <p>AI fetches market prices</p>
+                    </div>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Analyze</h3>
+                        <p>Calculate final rate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack Section -->
+    <section id="tech" class="tech-stack">
+        <div class="container">
+            <h2>Technology Stack</h2>
+            <div class="tech-grid">
+                <div class="tech-category">
+                    <h3>Backend</h3>
+                    <div class="tech-items">
+                        <span class="tech-badge">FastAPI 0.104+</span>
+                        <span class="tech-badge">Python 3.9+</span>
+                        <span class="tech-badge">SQLAlchemy</span>
+                        <span class="tech-badge">Pydantic</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3>Frontend</h3>
+                    <div class="tech-items">
+                        <span class="tech-badge">React 18.2+</span>
+                        <span class="tech-badge">Tailwind CSS</span>
+                        <span class="tech-badge">Axios</span>
+                        <span class="tech-badge">Node.js 16+</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3>Database</h3>
+                    <div class="tech-items">
+                        <span class="tech-badge">PostgreSQL 12+</span>
+                        <span class="tech-badge">SQLite</span>
+                        <span class="tech-badge">Alembic</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3>Infrastructure</h3>
+                    <div class="tech-items">
+                        <span class="tech-badge">Docker</span>
+                        <span class="tech-badge">Nginx</span>
+                        <span class="tech-badge">GitHub Actions</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3>AI Integration</h3>
+                    <div class="tech-items">
+                        <span class="tech-badge">OpenAI GPT-4o</span>
+                        <span class="tech-badge">Anthropic Claude</span>
+                        <span class="tech-badge">Web Search</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3>Deployment</h3>
+                    <div class="tech-items">
+                        <span class="tech-badge">AWS</span>
+                        <span class="tech-badge">Azure</span>
+                        <span class="tech-badge">DigitalOcean</span>
+                        <span class="tech-badge">Heroku</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Start Section -->
+    <section id="quickstart" class="quick-start">
+        <div class="container">
+            <h2>Quick Start</h2>
+            <div class="quickstart-content">
+                <div class="quickstart-code">
+                    <h3>One-Command Setup</h3>
+                    <pre><code>git clone https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan.git
+cd Rate-Analysis-for-Bhutan
+docker-compose up</code></pre>
+                    <p class="code-note">Then visit <strong>http://localhost</strong> in your browser</p>
+                </div>
+                <div class="quickstart-manual">
+                    <h3>Manual Setup</h3>
+                    <ol>
+                        <li>Clone the repository</li>
+                        <li>Configure backend .env with OpenAI/Anthropic API key</li>
+                        <li>Install Python dependencies: <code>pip install -r requirements.txt</code></li>
+                        <li>Start backend: <code>python -m app.main</code></li>
+                        <li>In another terminal, install and start frontend with <code>npm start</code></li>
+                        <li>Visit http://localhost:3000</li>
+                    </ol>
+                </div>
+            </div>
+            <div class="requirements">
+                <h3>Requirements</h3>
+                <ul>
+                    <li>✅ Docker & Docker Compose (easiest)</li>
+                    <li>✅ Python 3.9+ (for manual setup)</li>
+                    <li>✅ Node.js 16+ (for frontend)</li>
+                    <li>✅ OpenAI or Anthropic API key</li>
+                    <li>✅ PostgreSQL 12+ (or use SQLite for dev)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Documentation Preview -->
+    <section id="demo" class="api-demo">
+        <div class="container">
+            <h2>API Endpoints</h2>
+            <div class="api-grid">
+                <div class="api-card">
+                    <div class="api-method">GET</div>
+                    <div class="api-path">/api/items/search</div>
+                    <p>Search BSR items by code or description</p>
+                </div>
+                <div class="api-card">
+                    <div class="api-method">POST</div>
+                    <div class="api-path">/api/market-rates/generate</div>
+                    <p>AI-generate market rates for location</p>
+                </div>
+                <div class="api-card">
+                    <div class="api-method">POST</div>
+                    <div class="api-path">/api/analyze-rate</div>
+                    <p>Calculate rate with provided labour/material costs</p>
+                </div>
+                <div class="api-card">
+                    <div class="api-method">POST</div>
+                    <div class="api-path">/api/rate-analysis/full</div>
+                    <p>Automated full workflow analysis</p>
+                </div>
+                <div class="api-card">
+                    <div class="api-method">POST</div>
+                    <div class="api-path">/api/batch-analysis</div>
+                    <p>Analyze multiple items in one request</p>
+                </div>
+                <div class="api-card">
+                    <div class="api-method">GET</div>
+                    <div class="api-path">/docs</div>
+                    <p>Interactive Swagger API documentation</p>
+                </div>
+            </div>
+            <div class="api-note">
+                <p>Full API documentation available at <strong>/docs</strong> endpoint when running the application</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documentation Links -->
+    <section class="documentation">
+        <div class="container">
+            <h2>Documentation</h2>
+            <div class="doc-grid">
+                <div class="doc-card">
+                    <h3>📖 README</h3>
+                    <p>Project overview and quick start guide</p>
+                    <a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan#readme" target="_blank" class="doc-link">Read →</a>
+                </div>
+                <div class="doc-card">
+                    <h3>🏗️ Architecture</h3>
+                    <p>Detailed system design and component overview</p>
+                    <a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan/blob/main/ARCHITECTURE.md" target="_blank" class="doc-link">Read →</a>
+                </div>
+                <div class="doc-card">
+                    <h3>🗄️ Database Schema</h3>
+                    <p>Complete database structure and relationships</p>
+                    <a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan/blob/main/docs/DATABASE_SCHEMA.md" target="_blank" class="doc-link">Read →</a>
+                </div>
+                <div class="doc-card">
+                    <h3>🚀 Deployment</h3>
+                    <p>Deploy to AWS, Azure, DigitalOcean, Heroku</p>
+                    <a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan/blob/main/DEPLOYMENT.md" target="_blank" class="doc-link">Read →</a>
+                </div>
+                <div class="doc-card">
+                    <h3>🤝 Contributing</h3>
+                    <p>Guidelines for contributing to the project</p>
+                    <a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan/blob/main/CONTRIBUTING.md" target="_blank" class="doc-link">Read →</a>
+                </div>
+                <div class="doc-card">
+                    <h3>⚡ Quick Start</h3>
+                    <p>Fast reference guide for common tasks</p>
+                    <a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan/blob/main/QUICK_START.md" target="_blank" class="doc-link">Read →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rate Formula Section -->
+    <section class="rate-formula">
+        <div class="container">
+            <h2>Rate Calculation Formula (BSR 2026)</h2>
+            <div class="formula-box">
+                <p class="formula-title">Final Rate = Base Cost + Statutory Charges + CPOH</p>
+                <div class="formula-breakdown">
+                    <div class="formula-item">
+                        <span class="formula-label">Base Cost:</span>
+                        <span class="formula-value">Labour + Material + Machinery</span>
+                    </div>
+                    <div class="formula-item">
+                        <span class="formula-label">Hand Tools & Equipment:</span>
+                        <span class="formula-value">5% on Labour</span>
+                    </div>
+                    <div class="formula-item">
+                        <span class="formula-label">Lubrication & Maintenance:</span>
+                        <span class="formula-value">5% on Machinery</span>
+                    </div>
+                    <div class="formula-item">
+                        <span class="formula-label">Material Wastage:</span>
+                        <span class="formula-value">5% on Materials</span>
+                    </div>
+                    <div class="formula-item">
+                        <span class="formula-label">Water Charges:</span>
+                        <span class="formula-value">1% on Base Cost</span>
+                    </div>
+                    <div class="formula-item">
+                        <span class="formula-label">CPOH (Contractor Profit & Overhead):</span>
+                        <span class="formula-value">10% on Total</span>
+                    </div>
+                </div>
+                <p class="formula-currency">All calculations in Bhutanese Ngultrum (Nu.)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <h2>Project Stats</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">API Endpoints</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">7</div>
+                    <div class="stat-label">Database Tables</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">React Components</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Core Services</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">Deployment Platforms</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Bhutan Locations</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Get Started?</h2>
+            <p>Join the community and contribute to Bhutan's construction industry digitalization</p>
+            <div class="cta-buttons">
+                <a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan" class="btn btn-primary btn-large">View on GitHub</a>
+                <a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan/fork" class="btn btn-secondary btn-large">Fork Repository</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Bhutan Rate Analysis System</h4>
+                    <p>AI-powered tender rate analysis for Bhutan's construction industry</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan" target="_blank">GitHub</a></li>
+                        <li><a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan/issues" target="_blank">Issues</a></li>
+                        <li><a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan/discussions" target="_blank">Discussions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Documentation</h4>
+                    <ul>
+                        <li><a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan/blob/main/README.md" target="_blank">README</a></li>
+                        <li><a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan/blob/main/ARCHITECTURE.md" target="_blank">Architecture</a></li>
+                        <li><a href="https://github.com/Tiidee-Git/Rate-Analysis-for-Bhutan/blob/main/DEPLOYMENT.md" target="_blank">Deployment</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>License</h4>
+                    <p>MIT License - Free to use and modify</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bhutan Rate Analysis System. Made with ❤️ for Bhutan's Construction Industry.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
